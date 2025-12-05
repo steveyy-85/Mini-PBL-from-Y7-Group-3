@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../html"
+		},
+		{
+			"path": "../form"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ICT Mini PBL"
+	}
+}

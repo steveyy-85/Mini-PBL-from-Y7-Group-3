@@ -1,0 +1,84 @@
+h1 {
+    text-align: center;
+    color: black;
+    text-decoration: solid;
+      }
+
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #9bbef3;
+  }
+
+  .menu-bar {
+    background-color: #4a90e2;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+    height: 70px;
+    align-items: center;
+  }
+
+  .menu-bar a {
+    float: left;
+    color: white;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+  }
+
+  .menu-bar a:hover {
+    border: white 2px solid;
+    border-radius: 10px;
+    transition: 0.7s;
+    background-color: rgba(255, 255, 255, 0.27);
+    backdrop-filter: blur(1px);
+  }
+
+  h2 {
+    text-decoration: solid;
+    font-style: italic;
+    margin: 10px;
+  }
+  
+  .container {
+    text-decoration: none;
+    color: black;
+    background-color: #74abea;
+    border-radius: 10px;
+    border-style: solid;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-right: 50px;
+    height: 200px;
+    
+  }
+
+  .para1 {
+    margin: 20px;
+  }
+  .container2 {
+      text-decoration: none;
+      color: black;
+      background-color: #74abea;
+      border-radius: 10px;
+      border-style: solid;
+      margin-top: 50px;
+      margin-left: 50px;
+      margin-right: 50px;
+      height: 150px;
+  }
+  .selfcare2 {
+    height: 320px;
+    width: 300;
+    margin-left: 770px;
+    border-radius: 10px;
+    border-style: solid;
+  }
+  .para2 {
+    margin: 20px;
+  }

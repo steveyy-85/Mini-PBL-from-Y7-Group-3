@@ -1,0 +1,215 @@
+body{
+    margin: 0;
+    background-color: #9bbef3;
+}
+
+.menu_bar {
+    background-color: #4a90e2;
+    padding: 0px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    position: relative;
+    z-index: 9999;
+}
+
+.dropbtn {
+    background-color: transparent;
+    height: 30px;
+    border: none;
+    cursor: pointer;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+    
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 10px;
+    text-decoration: none;
+    display: block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 120px;
+    border: 1px solid #ccc;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+}
+
+.page1 {
+    color: white;
+}
+
+.idk {
+    color: white;
+    text-decoration: none;
+    font-family: "Abril Fatface", serif;
+    font-weight: 400;
+    font-style: normal;
+    margin: 20px;
+    font-size: 20px;
+    
+}
+
+.menu_bar button {
+    background-color: #4a90e2;
+    border: none;
+    height: 40px;
+}
+
+.menu_bar button:hover {
+    border: white solid 2px;
+    border-radius: 12px;
+}
+
+.container1 {
+    background-color: #74abea;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 100px;
+    height: 500px;
+    border-radius: 20px;
+    color: white;
+    border-left: #4a90e2 solid 20px;
+}
+
+.caretitle {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.para1 {
+    width: 700px;
+    display: flex;
+    float: right;
+    text-align: left;
+    margin-right: 100px;
+    padding-top: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+}
+
+.img1 {
+    width: 400px;
+    padding-right: 200px;
+    
+}
+
+.container2 {
+    background-color: #4884c7;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 200px;
+    height: 500px;
+    border-radius: 20px;
+    color: white;
+    border-left: #2d6db7 solid 20px;
+}
+
+.supporttitle {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.para2 {
+    width: 700px;
+    display: flex;
+    float: right;
+    text-align: left;
+    margin-right: 100px;
+    padding-top: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+}
+
+.img2 {
+    width: 400px;
+    padding-right: 250px;
+    
+}
+
+.para23 {
+    width: 700px;
+    display: flex;
+    float: right;
+    text-align: left;
+    margin-right: 100px;
+    padding-top: 30px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 22px;
+}
+
+.header11 {
+    display: inline;
+    position: relative;
+}
+
+.headerimg {
+    width: 100%;
+}
+
+.Welcome1 {
+    position: absolute;
+    top: 20%;
+    padding-bottom: 570px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 84px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.container3 {
+    display: flex;
+    justify-content: space-between;
+    background-color: #3c6ba0;
+    height: 500px;
+    margin-left: 20px;
+    margin-right: 20px;
+    border-radius: 20px;
+    color: white;
+    border-left: #2a4d75 20px solid;
+    margin-top: 200px;
+}
+
+.container3 img {
+    height: 200px;
+    margin-top: 100px;
+    margin-right: 100px;
+    margin-left: 100px;
+    border-radius: 110px;
+    border: #2a4d75 5px solid;
+}
+
+.container3 p {
+    width: 200px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.container3 h1 {
+    font-size: 20px;
+}
+
+hr {
+    height: 4px;
+    margin-top: 200px;
+    width: 92%;
+}
